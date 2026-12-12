@@ -49,6 +49,8 @@ msr读取源语句
 
 ## 漏洞复现
 
+<video src="https://github.com/DDL08/W-P/blob/main/%E7%BD%91%E6%98%93/mumu-msr%E5%AF%84%E5%AD%98%E5%99%A8%E8%AF%BB%E5%8F%96.mp4" controls width="100%"></video>
+
 ```
 sc create WinRing0 type= kernel binPath= "F:\my-claude\msr-tool\WinRing0x64.sys" start= demand
 
@@ -64,6 +66,8 @@ sc create WinRing0 type= kernel binPath= "F:\my-claude\msr-tool\WinRing0x64.sys"
 ## 漏洞利用脚本
 
 编译好的https://github.com/DDL08/W-P/blob/main/%E7%BD%91%E6%98%93/msr.exe
+
+
 
 ```
 // msr.c - 通过 WinRing0 设备读取 MSR (IOCTL 0x9C402084)
