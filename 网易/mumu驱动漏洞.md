@@ -49,7 +49,7 @@ msr读取源语句
 
 ## 漏洞复现
 
-<video src="https://github.com/DDL08/W-P/blob/main/%E7%BD%91%E6%98%93/mumu-msr%E5%AF%84%E5%AD%98%E5%99%A8%E8%AF%BB%E5%8F%96.mp4" controls width="100%"></video>
+复现视频链接https://github.com/DDL08/W-P/blob/main/%E7%BD%91%E6%98%93/mumu-msr%E5%AF%84%E5%AD%98%E5%99%A8%E8%AF%BB%E5%8F%96.mp4
 
 ```
 sc create WinRing0 type= kernel binPath= "F:\my-claude\msr-tool\WinRing0x64.sys" start= demand
