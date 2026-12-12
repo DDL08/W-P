@@ -16,7 +16,8 @@ NetEase(Hangzhou) Network Co. Ltd.
 
 Microsoft Windows Hardware Compatibility Publisher
 
-![image-20261212151759901](F:/my-claude/%E4%BB%A3%E7%A0%81%E5%BC%80%E5%8F%91/mumu%E9%A9%B1%E5%8A%A8%E6%BC%8F%E6%B4%9E.assets/image-20261212151759901.png)
 
+
+<img width="2560" height="1466" alt="image-20261212151759901" src="https://github.com/user-attachments/assets/c9442bec-dbb8-43b7-b919-e8faef2404c7" />
 
 
