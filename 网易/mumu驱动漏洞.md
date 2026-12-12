@@ -8,6 +8,10 @@
 
 这网易的cdn下载站
 
+驱动链接
+
+https://github.com/DDL08/W-P/blob/main/%E7%BD%91%E6%98%93/WinRing0x64.sys
+
 目前是2023年到2026年未曾修改过，都存在驱动文件WinRing0x64.sys
 
 拥有签名
@@ -58,6 +62,8 @@ sc create WinRing0 type= kernel binPath= "F:\my-claude\msr-tool\WinRing0x64.sys"
 <img width="2473" height="907" alt="image" src="https://github.com/user-attachments/assets/2490c460-bbbb-47d8-8037-fd0a56993a11" />
 
 ## 漏洞利用脚本
+
+编译好的https://github.com/DDL08/W-P/blob/main/%E7%BD%91%E6%98%93/msr.exe
 
 ```
 // msr.c - 通过 WinRing0 设备读取 MSR (IOCTL 0x9C402084)
