@@ -12,7 +12,7 @@ Prerequisites: `ampa.sys` is loaded on the target machine (installing/running AO
 
 Contact: +86 13314692694
 
-Proof-of-concept video: included in the archive (the screenshots are also in this folder)
+Proof-of-concept video: [傲梅分区助手ampa.mp4](./%E5%82%B2%E6%A2%85%E5%88%86%E5%8C%BA%E5%8A%A9%E6%89%8Bampa.mp4)
 
 Vendor evidence: CHENGDU AOMEI Technology Co., Ltd.
 
@@ -696,15 +696,14 @@ privilege_count = 1
 [i] SYSTEM\CurrentControlSet\Services\ZzAomeiPocTest\Parameters 存在 = 0
 ```
 
-**Evidence files**:
+**Evidence files** (all bundled in this folder):
 
-```
-PoC\poc_ampa_wowreg.c              PoC source
-PoC\poc_ampa_wowreg.exe            compiled x64 PoC
-PoC\ampa_wowreg_poc.log            full run log (control ACCESS_DENIED + deletion via the driver)
-x64\ampa.sys                       analysed driver (byte-identical to the file in System32)
-报告\傲梅分区助手ampa.sys_wowreg任意HKLM注册表项删除.md   (the Chinese report)
-```
+- Driver (x64, tested sample; byte-identical to `C:\Windows\System32\ampa.sys`, SHA-256 `01d51df682136cce453bb1da8964073e6bc7297ce4dae7301c753bb618a69469`): [x64/ampa.sys](./x64/ampa.sys)
+- Driver (x86 build variant, SHA-256 `e7c36bd616a03cd9a8d9a0e6d63b84c0015391c1bd2260212ad95d45f8e8c32d`): [x86/ampa.sys](./x86/ampa.sys)
+- PoC source: [PoC/poc_ampa_wowreg.c](./PoC/poc_ampa_wowreg.c)
+- Compiled x64 PoC: [PoC/poc_ampa_wowreg.exe](./PoC/poc_ampa_wowreg.exe)
+- Full run log (control ACCESS_DENIED + deletion via the driver): [PoC/ampa_wowreg_poc.log](./PoC/ampa_wowreg_poc.log)
+- Demonstration video: [傲梅分区助手ampa.mp4](./%E5%82%B2%E6%A2%85%E5%88%86%E5%8C%BA%E5%8A%A9%E6%89%8Bampa.mp4)
 
 # Relationship to Existing CVEs (Duplicate Check)
 
