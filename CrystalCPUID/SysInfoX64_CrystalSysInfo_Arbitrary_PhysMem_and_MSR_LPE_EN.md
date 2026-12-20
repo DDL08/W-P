@@ -12,7 +12,7 @@ Preconditions: `SysInfoX64.sys` is already loaded on the target (running `Crysta
 
 Suggested severity: CVSS v3.1 `AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H` (7.8). Tentative: it assumes that the default DACL of `\Device\CrystalSysInfo` allows a standard user to open the device; the restricted-token check is part of the reproduction procedure below.
 
-Contact: 13314692694
+Contact: ddl08@qq.com
 
 Proof-of-concept video: [SysInfoX64.mp4](./SysInfoX64.mp4)
 
@@ -761,13 +761,9 @@ If the service was registered by the product, stop it but do not delete it.
 # References
 
 1. Vendor website: https://crystalmark.info/
-
-2. CrystalCPUID product page: https://crystalmark.info/en/software/crystalcpuid/
-
-3. Download page (source of the sample): https://crystalmark.info/en/download/
-
-4. Archive package containing the driver: https://crystalmark.info/download/archive/CrystalCPUID/CrystalCPUID415x64.zip
-
-5. LOLDrivers entry: https://www.loldrivers.io/drivers/84ccb68d-ce34-4aa2-98d5-7f473c2e1b07/
-
-6. namazso/physmem_drivers: https://github.com/namazso/physmem_drivers
+2. 
+3. CrystalCPUID product page: https://crystalmark.info/en/software/crystalcpuid/
+4. 
+5. Download page (source of the sample): https://crystalmark.info/en/download/
+6. 
+7. Archive package containing the driver: https://crystalmark.info/download/archive/CrystalCPUID/CrystalCPUID415x64.zip
