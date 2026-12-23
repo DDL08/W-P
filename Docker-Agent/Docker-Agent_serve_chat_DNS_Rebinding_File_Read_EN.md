@@ -446,8 +446,6 @@ File content written back in the SSE response → read by the cross-site request
 ## 5. Public status / timeline
 
 - 2026-11-27: original submission of this vulnerability (tested v1.166.0);
-- 2026-12-21: upstream public issue **#5279** "serve a2a and serve chat do not validate Host header on unauthenticated loopback listeners" (covers only the Host-header/DNS-rebinding validation, does not mention the read_file file-read chain);
-- Fix PRs **#5280** (2026-12-21) and **#5283** (2026-12-22) wrap `pkg/a2a` and `pkg/chatserver` in `httpsec.LoopbackHost`; both are still **open and unmerged** as of 2026-12-23;
 - The earlier PR #4632 (2026-10-19) only fixed CSRF + DNS rebinding for `serve api`.
 
 ## 6. Root cause
