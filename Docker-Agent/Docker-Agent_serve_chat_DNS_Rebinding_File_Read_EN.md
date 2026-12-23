@@ -446,6 +446,7 @@ File content written back in the SSE response → read by the cross-site request
 ## 5. Public status / timeline
 
 - 2026-11-27: original submission of this vulnerability (tested v1.166.0);
+
 - The earlier PR #4632 (2026-10-19) only fixed CSRF + DNS rebinding for `serve api`.
 
 ## 6. Root cause
