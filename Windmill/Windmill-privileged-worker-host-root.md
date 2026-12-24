@@ -149,8 +149,6 @@ The PoC only opens `/dev/sda2` with `O_RDWR` and reads the superblock; no data i
 
 ---
 
-> Notes before submission:
+> Notes:
 >
-> 1. **Novelty risk is high.** Windmill's own `backend/THREAT_MODEL.md` already documents T5 ("weak-by-default isolation", status *unmitigated*) and lists `privileged containers` among the docker-compose defaults in EP15, and issue #7619 (2026-01-20) publicly discussed the Community Edition having no sandboxing. The concrete `privileged: true` worker → host `/dev/sda2` read/write chain appears not to have a dedicated public report or CVE, but a reviewer may treat it as a documented, accepted deployment risk. Frame it as "official compose default grants host disk access to any workspace member" rather than a novel sandbox escape.
 > 2. As of 2026-12-24 no CVE exists for the `privileged: true` worker; the closest CVE (CVE-2026-47107) concerns nsjail `/etc` bind mounts on older versions.
-> 3. `TARGET`, workspace names, test accounts and host device paths are placeholders; redact real values in any screenshots used in the submission.
