@@ -145,7 +145,6 @@ The PoC only opens `/dev/sda2` with `O_RDWR` and reads the superblock; no data i
 - Windmill source: <https://github.com/windmill-labs/windmill> (`docker-compose.yml`, `backend/windmill-worker/src/common.rs`, `backend/windmill-worker/src/worker.rs`)
 - Vendor isolation documentation: <https://www.windmill.dev/docs/advanced/security_isolation>
 - Vendor threat model: `backend/THREAT_MODEL.md` (T5 "Worker compromise & cross-tenant access via weak-by-default isolation"; EP15 lists "privileged containers" in docker-compose defaults; recommends removing privileged/dind defaults from the shipped compose)
-- Prior public discussion: issue #7619 (2026-01-20, "Fix intentional security vulnerability in Community Edition"); PR #12288 (2026-11-06, isolation probe log levels)
 - Related CVE: CVE-2026-47107 (nsjail `/etc` bind mount, < 1.703.2) — a different issue
 
 ---
