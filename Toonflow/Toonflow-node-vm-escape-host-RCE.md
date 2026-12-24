@@ -23,7 +23,6 @@ Provider source is compiled and evaluated inside `node:vm`, but the context is p
 
 ```ts
 // provider.ts:700-712 (master, 2026-12-24)
-// ACT: VM 只隔离可信供应商的全局上下文；不可信代码需要独立进程等更强隔离。
 const context = createContext({
   Buffer, atob, btoa, URL, URLSearchParams, TextEncoder, TextDecoder, Blob,
   AbortController, AbortSignal, setTimeout, clearTimeout,
